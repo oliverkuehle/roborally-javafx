@@ -1,0 +1,20 @@
+.copyrightButton {
+
+    -fx-font-size: 27;
+    -fx-background-color: #d67c29;
+    -fx-border-color: black;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.copyrightButton:hover {
+    -fx-background-color: #cc6630;
+}
+
+.copyrightButton:disabled  {
+    -fx-background-color: #9A9A9A;
+}
+
+.copyrightButton:pressed {
+    -fx-background-color: #b05322;
+}

@@ -1,0 +1,19 @@
+.filterOptionButton {
+    -fx-border-color: gray;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+
+#selectedFilterButton {
+    -fx-background-color: lightgray;
+    -fx-border-color: gray;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 12;
+}
+
+#popOverContent {
+    -fx-padding: 10;
+    -fx-spacing: 6;
+}

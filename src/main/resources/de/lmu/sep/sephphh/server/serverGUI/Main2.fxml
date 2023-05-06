@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@design.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.server.serverGUI.ViewModel">
+   <ImageView fitHeight="400.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true">
+      <Image url="@BackGround.png" />
+   </ImageView>
+   <Button fx:id="close_Button" layoutX="570.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onCloseButton" onMouseEntered="#hoverStart" onMouseExited="#hoverEnd" prefHeight="30.0" prefWidth="30.0" styleClass="closeButton" stylesheets="@design.css">
+      <graphic>
+         <ImageView fitHeight="30" fitWidth="30.0" onMouseEntered="#hoverStart" onMouseExited="#hoverEnd" pickOnBounds="true" preserveRatio="true">
+            <Image url="@closeButton.png" />
+         </ImageView>
+      </graphic>
+   </Button>
+   <StackPane layoutX="100.0" layoutY="115.0" prefHeight="170.0" prefWidth="160.0">
+      <Pane styleClass="blackShadow" />
+      <AnchorPane>
+         <Label alignment="CENTER" layoutX="10.0" layoutY="80.0" styleClass="textSmall" text="Port:" />
+         <TextField fx:id="inputPort" alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="75.0" prefHeight="25.0" prefWidth="50.0" promptText="enter port" text="6666" />
+         <Button fx:id="startButton" alignment="CENTER" defaultButton="true" layoutX="10.0" layoutY="110.0" mnemonicParsing="false" onAction="#onStartButtonClicked" prefHeight="25.0" prefWidth="90.0" text="Start server" />
+         <Label layoutX="10.0" layoutY="5.0" styleClass="bigText" text="Server" />
+         <AnchorPane layoutX="10.0" layoutY="40.0" minHeight="-Infinity" minWidth="-Infinity">
+            <Spinner fx:id="min_Player_Spinner" layoutX="70.0" prefHeight="25.0" prefWidth="50.0" />
+            <Label styleClass="textSmall" text="min Players:" />
+         </AnchorPane>
+      </AnchorPane>
+   </StackPane>
+   <StackPane layoutX="345.0" layoutY="115.0" prefHeight="170.0" prefWidth="160.0">
+      <Pane styleClass="blackShadow2" />
+      <AnchorPane>
+         <Label layoutX="10.0" layoutY="5.0" styleClass="bigText" text="Debugging" />
+         <AnchorPane layoutX="10.0" layoutY="40.0">
+            <Slider fx:id="animationSpeedSlider" layoutY="25.0" majorTickUnit="10.0" max="20.0" minorTickCount="2" prefHeight="17.0" prefWidth="150.0" showTickMarks="true" />
+            <Label styleClass="textSmall" text="AnimationSpeed" />
+            <TextField fx:id="animationSpeedTextField" layoutX="100.0" prefHeight="25.0" prefWidth="45.0" />
+         </AnchorPane>
+         <Button fx:id="myButton" layoutX="10.0" layoutY="90.0" mnemonicParsing="false" onAction="#printInfo" text="Info" />
+         <Button fx:id="cheatButton" layoutX="59.0" layoutY="90.0" mnemonicParsing="false" onAction="#showCheatPopUp" text="Move" />
+      </AnchorPane>
+   </StackPane>
+</AnchorPane>

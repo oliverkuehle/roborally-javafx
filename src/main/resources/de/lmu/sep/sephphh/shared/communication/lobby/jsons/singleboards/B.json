@@ -1,0 +1,233 @@
+{
+  "gameMap": [
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "left"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Antenna"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ]
+    ]
+  ]
+}

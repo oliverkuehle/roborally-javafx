@@ -1,0 +1,117 @@
+/* Button style */
+
+
+
+.otherPlayersReadyState {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 10;
+}
+
+.otherPlayersReadyState CheckBox {
+    -fx-font-size: 18;
+    -fx-focus-traversable: false;
+}
+
+.otherPlayersReadyState Label {
+    -fx-font-size: 15;
+    -fx-wrap-text: true;
+}
+
+#preGameLobbyView {
+    -fx-background-color: #F9F9F9;
+    -fx-alignment: CENTER;
+    -fx-spacing: 15;
+}
+
+#preGameLobbyView Button {
+    -fx-focus-traversable: false;
+}
+
+#boardSelectionVBox {
+    -fx-alignment: center;
+    -fx-padding: 10, 0, 8, 0;
+}
+
+.boardSelectionFlowPane {
+    -fx-padding: 5, 3, 5, 3;
+    -fx-hgap: 4;
+    -fx-vgap: 5;
+    -fx-alignment: CENTER;
+}
+
+.boardButton {
+    -fx-border-color: black;
+    -fx-border-radius: 8;
+    -fx-border-width: 1px;
+    -fx-background-radius: 8;
+    -fx-font-size: 13px;
+}
+
+.boardSelectionLabel {
+    -fx-font-family: "Futura Medium Italic";
+    -fx-font-size: 16px;
+}
+
+.easyBoardsLabel {
+    -fx-text-fill: #4ca838;
+}
+
+.easyBoardsButton {
+    -fx-background-color: #82d772;
+}
+
+.easyBoardsButton:hover {
+    -fx-background-color: #65c554;
+}
+
+.easyBoardsButton:pressed {
+    -fx-background-color: #47a637;
+}
+
+.intermediateBoardsLabel {
+    -fx-text-fill: #4f9bcb;
+}
+
+.intermediateBoardButton {
+    -fx-background-color: #73afda;
+}
+
+.intermediateBoardButton:hover  {
+    -fx-background-color: #61a0cb;
+}
+
+.intermediateBoardButton:pressed  {
+    -fx-background-color: #408cc0;
+}
+
+.advancedBoardsLabel {
+    -fx-text-fill: #d38445;
+}
+
+.advancedBoardButton {
+    -fx-background-color: #e89f62;
+}
+
+.advancedBoardButton:hover  {
+    -fx-background-color: #d58d65;
+}
+
+.advancedBoardButton:pressed  {
+    -fx-background-color: #be764b;
+}
+
+.robotsMustDieBoardsLabel {
+    -fx-text-fill: #c44f4f;
+}
+
+.robotsMustDieBoardButton {
+    -fx-background-color: #d76969;
+}
+
+.robotsMustDieBoardButton:hover  {
+    -fx-background-color: #cb5757;
+}
+
+.robotsMustDieBoardButton:pressed  {
+    -fx-background-color: #b04242;
+}

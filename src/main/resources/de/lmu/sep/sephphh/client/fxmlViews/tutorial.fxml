@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="666.0" prefWidth="1277.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.TutorialController">
+   <stylesheets>
+      <URL value="@../stylesheets/tutorial.css" />
+      <URL value="@../stylesheets/fonts/futuraFont.css" />
+   </stylesheets>
+   <ImageView fx:id="tutorialSlide" fitHeight="720.0" fitWidth="1278.0" layoutX="-1.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+      <Image url="@../assets/tutorial/Start.png" />
+   </ImageView>
+   <Button fx:id="nextButton" layoutX="968.0" layoutY="565.0" mnemonicParsing="false" onAction="#onNextButtonClicked" styleClass="defaultButtonStyle" text="Next &gt;">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+   </Button>
+   <Button fx:id="backButton" disable="true" layoutX="884.0" layoutY="565.0" mnemonicParsing="false" onAction="#onBackButtonClicked" styleClass="defaultButtonStyle" text="&lt; Back">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+   </Button>
+   <Button id="goBackToMainMenu" layoutX="1128.0" layoutY="562.0" mnemonicParsing="false" onAction="#onMainMenuClicked" text="Main Menu">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+   </Button>
+</AnchorPane>

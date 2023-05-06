@@ -1,0 +1,8 @@
+@font-face {
+    src:url("../../fonts/Futura-Bold.ttf");
+}
+
+.futuraFontBold {
+    -fx-font-family: "Futura Bold";
+}
+

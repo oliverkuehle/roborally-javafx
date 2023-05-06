@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane id="phoneBody" fx:id="phoneViewStackPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" pickOnBounds="false" prefHeight="666.0" prefWidth="339.0" stylesheets="@../../../stylesheets/mainStage/phone/phoneBody.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.phone.PhoneController">
+    <GridPane id="phoneBackground" fx:id="phoneDisplay">
+        <columnConstraints>
+            <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints fillHeight="false" maxHeight="29.0" minHeight="10.0" prefHeight="29.0" vgrow="SOMETIMES" />
+            <RowConstraints fillHeight="false" minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="-Infinity" minHeight="10.0" prefHeight="60.0" vgrow="SOMETIMES" />
+            <RowConstraints />
+        </rowConstraints>
+        <StackPane.margin>
+            <Insets bottom="17.0" left="22.0" right="22.0" top="16.0" />
+        </StackPane.margin>
+        <Label fx:id="phoneTime" text="9:41" GridPane.halignment="RIGHT">
+            <GridPane.margin>
+                <Insets right="4.0" top="2.0" />
+            </GridPane.margin>
+        </Label>
+        <Label id="batterySVG" fx:id="phoneEnergy" styleClass="phoneEnergy" text="5" GridPane.columnIndex="3" GridPane.halignment="LEFT" />
+        <TabPane fx:id="phoneContent" prefHeight="538.0" prefWidth="294.0" styleClass="tab-pane" tabClosingPolicy="UNAVAILABLE" GridPane.columnSpan="4" GridPane.rowIndex="1">
+            <Tab id="overview" fx:id="overviewTab" closable="false" text="">
+                <fx:include source="phonePreGameLobby.fxml" />
+            </Tab>
+            <Tab id="upgrades" fx:id="upgradesTab" closable="false" disable="true" text="">
+            </Tab>
+            <Tab id="history" fx:id="historyTab" closable="false" disable="true" text="">
+            </Tab>
+            <Tab id="chat" fx:id="chatTab" closable="false" text="">
+                <fx:include source="phoneChat.fxml" />
+            </Tab>
+        </TabPane>
+        <Label fx:id="overviewButton" contentDisplay="TOP" graphicTextGap="0.0" onMouseClicked="#onOverviewClicked" styleClass="active" text="Overview" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+            <graphic>
+                <Region id="overviewSVG" prefHeight="32.0" prefWidth="50.0" />
+            </graphic>
+            <GridPane.margin>
+                <Insets left="12.0" />
+            </GridPane.margin>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Label>
+        <Label fx:id="upgradesButton" contentDisplay="TOP" disable="true" graphicTextGap="0.0" onMouseClicked="#onUpgradesClicked" opacity="0.2" styleClass="inactive" text="Upgrades" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+            <graphic>
+                <Region id="upgradesSVG" prefHeight="34.0" prefWidth="35.0" />
+            </graphic>
+            <GridPane.margin>
+                <Insets left="4.0" />
+            </GridPane.margin>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Label>
+        <Label fx:id="historyButton" contentDisplay="TOP" disable="true" graphicTextGap="0.0" onMouseClicked="#onHistoryClicked" opacity="0.2" styleClass="inactive" text="History" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+            <graphic>
+                <Region id="historySVG" prefHeight="32.0" prefWidth="33.0" />
+            </graphic>
+            <GridPane.margin>
+                <Insets right="4.0" />
+            </GridPane.margin>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Label>
+        <Label fx:id="chatButton" contentDisplay="TOP" graphicTextGap="0.0" onMouseClicked="#onChatClicked" styleClass="inactive" text="Chat" GridPane.columnIndex="3" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+            <graphic>
+                <Region id="chatSVG" prefHeight="31.0" prefWidth="31.0" />
+            </graphic>
+            <GridPane.margin>
+                <Insets right="12.0" />
+            </GridPane.margin>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Label>
+        <fx:include fx:id="phaseOverview" source="phonePhaseOverview.fxml" GridPane.columnSpan="4" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="TOP" />
+        <fx:include fx:id="registrationView" source="phoneRegistration.fxml" GridPane.columnSpan="3" GridPane.rowIndex="1" GridPane.rowSpan="2" GridPane.valignment="TOP" />
+    </GridPane>
+    <ImageView fitHeight="670.0" fitWidth="330.0" preserveRatio="true">
+        <Image url="@../../../assets/phone_body.png" />
+    </ImageView>
+</StackPane>

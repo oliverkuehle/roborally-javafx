@@ -1,0 +1,54 @@
+.selected {
+    -fx-opacity: 1;
+}
+
+ImageView:hover {
+    -fx-opacity: 1;
+}
+
+ImageView {
+    -fx-opacity: 0.5;
+}
+
+#inputName {
+    -fx-border-color: #4AA35A;
+}
+
+#difficulty {
+    -fx-background-color: #CA2FEE;
+    -fx-text-fill: white;
+}
+#difficultyText {
+    -fx-background-color: #CA2FEE;
+    -fx-font-size: 20px;
+}
+
+.segmentedButton {
+    -fx-font-family: "Futura Medium";
+    -fx-focus-traversable: false;
+    -fx-font-size: 15;
+    -fx-wrap-text: true;
+    -fx-background-color: #CA2FEE;
+    -fx-text-fill: white;
+    -fx-text-alignment: center;
+    -fx-cursor: hand;
+}
+
+.segmentedButton:selected,
+.segmentedButton:hover {
+    -fx-background-color: #7F1997;
+}
+
+.doneButton {
+    -fx-background-color: #CA2FEE;
+    -fx-border-color: black;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+}
+.doneButton:hover {
+    -fx-background-color: #7F1997;
+}
+.doneButton:disabled {
+    -fx-background-color: #9A9A9A;
+}

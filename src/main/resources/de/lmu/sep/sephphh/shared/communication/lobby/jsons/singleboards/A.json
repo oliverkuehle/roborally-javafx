@@ -1,0 +1,229 @@
+{
+  "gameMap": [
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "left"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Antenna"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "A",
+          "type": "Empty"
+        }
+      ]
+    ]
+  ]
+}

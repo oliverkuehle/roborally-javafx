@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import org.controlsfx.control.HiddenSidesPane?>
+
+<HiddenSidesPane fx:id="hiddenSidesPane" animationDelay="0.0ms" animationDuration="600.0ms" minHeight="720.0"
+                 minWidth="1278.0" prefHeight="720.0" prefWidth="1278.0" triggerDistance="65.0"
+                 xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1"
+                 fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.HiddenSidesPaneController">
+    <content>
+        <fx:include source="desk.fxml"/>
+    </content>
+    <stylesheets>
+        <URL value="@../../stylesheets/fonts/futuraFont.css"/>
+        <URL value="@../../stylesheets/fonts/futuraFontItalic.css"/>
+        <URL value="@../../stylesheets/fonts/futuraFontBold.css"/>
+        <URL value="@../../stylesheets/fonts/futuraFontCondensed.css"/>
+    </stylesheets>
+</HiddenSidesPane>

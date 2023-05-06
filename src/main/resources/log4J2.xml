@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="ConsoleError" target="SYSTEM_ERR">
+            <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n%throwable</Pattern>
+            </PatternLayout>
+        </Console>
+        <Console name="ConsoleInfo" target="SYSTEM_OUT">
+            <ThresholdFilter level="INFO" onMatch="ACCEPT" onMismatch="DENY"/>
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n%throwable</Pattern>
+            </PatternLayout>
+        </Console>
+
+        <RollingFile name="ClientLogs"
+                     fileName="SEPlogging/client.log"
+                     filePattern="SEPlogging/log_archive/client/client.%i.log"
+                     append="true"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%-5p] %c{1} %m%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <OnStartupTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="2 MB"/>
+            </Policies>
+        </RollingFile>
+
+        <RollingFile name="ServerLogs"
+                     fileName="SEPlogging/server.log"
+                     filePattern="SEPlogging/log_archive/server/server.%i.log"
+                     append="true"
+                    ignoreExceptions="false">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%-5p] %c{1} %m%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <OnStartupTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="2 MB"/>
+            </Policies>
+        </RollingFile>
+
+        <RollingFile name="AllLogs"
+                     fileName="SEPlogging/all.log"
+                     filePattern="SEPlogging/log_archive/all/all.%i.log"
+                     append="true"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%-5p] %c{3} %m%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <OnStartupTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="2 MB"/>
+            </Policies>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <Logger name="de.lmu.sep.sephphh.client" level="trace" additivity="true">
+            <AppenderRef ref="ConsoleError"/>
+            <AppenderRef ref="ConsoleInfo"/>
+            <AppenderRef ref="ClientLogs"/>
+        </Logger>
+        <Logger name="de.lmu.sep.sephphh.server" level="trace" additivity="true">
+            <AppenderRef ref="ConsoleError"/>
+            <AppenderRef ref="ConsoleInfo"/>
+            <AppenderRef ref="ServerLogs"/>
+        </Logger>
+        <Logger name="de.lmu.sep.sephphh.shared" level="trace" additivity="true">
+            <AppenderRef ref="ConsoleError"/>
+            <AppenderRef ref="ConsoleInfo"/>
+        </Logger>
+        <Root level="trace">
+            <AppenderRef ref="AllLogs"/>
+        </Root>
+    </Loggers>
+</Configuration>

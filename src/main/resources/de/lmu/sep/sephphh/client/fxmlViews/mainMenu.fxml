@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.media.MediaView?>
+<?import javafx.scene.paint.Color?>
+
+<GridPane prefHeight="720.0" prefWidth="1278.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.MainMenuController">
+   <columnConstraints>
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="807.6676025390625" minWidth="10.0" percentWidth="56.0" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="538.7848510742188" minWidth="10.0" percentWidth="44.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints maxHeight="334.8326110839844" minHeight="10.0" percentHeight="35.0" prefHeight="244.57078552246094" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="331.42921447753906" minHeight="10.0" percentHeight="65.0" prefHeight="331.42921447753906" vgrow="SOMETIMES" />
+      <RowConstraints />
+      <RowConstraints />
+   </rowConstraints>
+   <MediaView fx:id="backgroundVideo" fitHeight="720.0" fitWidth="1278.0" GridPane.columnSpan="2" GridPane.rowSpan="4" />
+   <ImageView fitHeight="172.0" fitWidth="602.0" pickOnBounds="true" preserveRatio="true" GridPane.halignment="RIGHT" GridPane.valignment="BOTTOM">
+      <GridPane.margin>
+         <Insets bottom="20.0" />
+      </GridPane.margin>
+      <Image url="@../assets/roboRally_title.png" />
+      <effect>
+         <DropShadow height="29.84" offsetX="3.0" offsetY="7.0" radius="23.265" width="65.22" />
+      </effect>
+   </ImageView>
+   <VBox alignment="TOP_CENTER" spacing="20.0" GridPane.rowIndex="1">
+      <padding>
+         <Insets right="210.0" top="10.0" />
+      </padding>
+      <ImageView fx:id="playButton" fitHeight="150.0" fitWidth="250.0" onMouseClicked="#onPlayClicked" preserveRatio="true">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <Image url="@../assets/buttons/play.png" />
+         <effect>
+            <DropShadow height="26.9" radius="13.684999999999999" width="29.84">
+               <color>
+                  <Color opacity="0.8317399621009827" />
+               </color>
+            </DropShadow>
+         </effect>
+      </ImageView>
+      <ImageView fx:id="tutorialButton" fitHeight="150.0" fitWidth="250.0" onMouseClicked="#onTutorialClicked" preserveRatio="true">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <Image url="@../assets/buttons/tutorial.png" />
+         <effect>
+            <DropShadow height="26.9" radius="13.684999999999999" width="29.84">
+               <color>
+                  <Color opacity="0.8317399621009827" />
+               </color>
+            </DropShadow>
+         </effect>
+      </ImageView>
+      <ImageView fx:id="optionsButton" fitHeight="150.0" fitWidth="250.0" onMouseClicked="#onOptionsClicked" preserveRatio="true">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <Image url="@../assets/buttons/options.png" />
+         <effect>
+            <DropShadow height="26.9" radius="13.684999999999999" width="29.84">
+               <color>
+                  <Color opacity="0.8317399621009827" />
+               </color>
+            </DropShadow>
+         </effect>
+      </ImageView>
+      <ImageView fx:id="exitButton" fitHeight="150.0" fitWidth="250.0" onMouseClicked="#onExitClicked" preserveRatio="true">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <Image url="@../assets/buttons/exit.png" />
+         <effect>
+            <DropShadow height="26.9" radius="13.684999999999999" width="29.84">
+               <color>
+                  <Color opacity="0.8317399621009827" />
+               </color>
+            </DropShadow>
+         </effect>
+      </ImageView>
+   </VBox>
+   <Button fx:id="copyright" focusTraversable="false" mnemonicParsing="false" onAction="#copyYoutubeLinkBackgroundVideo" styleClass="copyrightButton" text="© Estajxo" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="1" GridPane.valignment="BOTTOM">
+      <GridPane.margin>
+         <Insets bottom="20.0" right="40.0" />
+      </GridPane.margin>
+      <padding>
+         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+      </padding>
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+      <effect>
+         <DropShadow height="26.9" offsetX="-1.0" radius="13.684999999999999" width="29.84" />
+      </effect>
+   </Button>
+   <stylesheets>
+      <URL value="@../stylesheets/fonts/futuraFont.css" />
+      <URL value="@../stylesheets/mainMenu.css" />
+   </stylesheets>
+</GridPane>

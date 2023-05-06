@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane fx:id="ticTacToeGrid" alignment="CENTER" prefHeight="150.0" prefWidth="150.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.board.TicTacToeController">
+   <columnConstraints>
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" percentWidth="33.0" />
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" />
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" percentWidth="33.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints minHeight="10.0" percentHeight="33.0" valignment="CENTER" />
+      <RowConstraints minHeight="10.0" percentHeight="33.0" valignment="CENTER" />
+      <RowConstraints minHeight="10.0" percentHeight="33.0" valignment="CENTER" />
+   </rowConstraints>
+   <padding>
+      <Insets left="5.0" right="15.0" top="30.0" />
+   </padding>
+   <ImageView fx:id="gridImage" fitHeight="107.0" fitWidth="117.0" mouseTransparent="true" pickOnBounds="true" rotate="2.0" GridPane.columnSpan="3" GridPane.halignment="CENTER" GridPane.rowSpan="3" GridPane.valignment="CENTER">
+      <GridPane.margin>
+         <Insets bottom="7.0" left="5.0" />
+      </GridPane.margin>
+      <cursor>
+         <Cursor fx:constant="DEFAULT" />
+      </cursor>
+      <Image url="@../../../assets/ticTacToe/Grid.png" />
+   </ImageView>
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+   </ImageView>
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="1" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="2" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.rowIndex="1" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.rowIndex="2" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+   <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+   <ImageView fx:id="victoryLine" fitHeight="40.0" fitWidth="110.0" mouseTransparent="true" pickOnBounds="true" scaleX="1.18" GridPane.columnSpan="3" GridPane.halignment="CENTER" GridPane.rowSpan="3" GridPane.valignment="CENTER">
+      <GridPane.margin>
+         <Insets bottom="10.0" />
+      </GridPane.margin>
+      <Image url="@../../../assets/ticTacToe/VictoryLine.png" />
+   </ImageView>
+</GridPane>

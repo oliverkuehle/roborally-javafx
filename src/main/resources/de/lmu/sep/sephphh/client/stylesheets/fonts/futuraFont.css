@@ -1,0 +1,24 @@
+@font-face {
+    src:url("../../fonts/Futura-Medium.ttf");
+}
+
+.futuraFont {
+    -fx-font-family: "Futura Medium";
+}
+
+
+.button {
+    -fx-font-family: "Futura Medium";
+}
+
+.label {
+    -fx-font-family: "Futura Medium";
+}
+
+.text-field {
+    -fx-font-family: "Futura Medium";
+}
+
+Text {
+    -fx-font-family: "Futura Medium";
+}

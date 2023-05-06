@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<Accordion maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="461.0"
+           prefWidth="600.0" xmlns="http://javafx.com/javafx/19">
+    <panes>
+        <TitledPane styleClass="outerTitledPane" text="Cards">
+            <Accordion>
+                <panes>
+                    <TitledPane text="Move I">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Move your robot in the direction it is facing one space forward."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Move II">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Move your robot in the direction it is facing two spaces forward."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Move III">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Move your robot in the direction it is facing three space forward."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Back Up">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Move your robot one space back. The robot does not change the direction it is facing."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Left Turn">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Turn your robot 90 degrees to the left. The robot remains in its current space."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Right Turn">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Turn your robot 90 degrees to the right. The robot remains in its current space."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="U-Turn">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Turn your robot 180 degrees so it faces the opposite direction. The robot remains in its current space."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Again">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Repeat the programming in your previous register. If your previous register was a damage card, draw a card from the top of your deck, and play that card this register. If you used an upgrade in your previous register that allowed you to play multiple programming cards, re-execute the second card. This card cannot be played in the first register."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Power Up">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Take one energy cube, and place it on your player mat."/>
+                        </TextFlow>
+                    </TitledPane>
+                </panes>
+                <opaqueInsets>
+                    <Insets/>
+                </opaqueInsets>
+                <padding>
+                    <Insets left="15.0"/>
+                </padding>
+            </Accordion>
+        </TitledPane>
+        <TitledPane styleClass="outerTitledPane" text="Damage Cards">
+            <Accordion>
+                <panes>
+                    <TitledPane text="Spam">
+                        <TextFlow prefHeight="77.0" prefWidth="581.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="This is the simplest form of damage. Robots must take a SPAM damage card when they are shot by a board or robot laser."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Virus">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="When you program a virus damage card, any robot on the board within a six-space radius of you must immediately take a virus card from the draw pile."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Trojan Horse">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="When you program a Trojan horse damage card, you must immediately take two SPAM damage cards."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Worm">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="When you program a worm damage card, you must immediately reboot your robot."/>
+                        </TextFlow>
+                    </TitledPane>
+                </panes>
+                <padding>
+                    <Insets left="15.0"/>
+                </padding>
+            </Accordion>
+        </TitledPane>
+        <TitledPane styleClass="outerTitledPane" text="Upgrade Cards">
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                <Accordion layoutX="37.0" layoutY="41.0" prefHeight="253.0" prefWidth="238.0">
+                    <panes>
+                        <TitledPane text="Admin Privilege">
+                            <TextFlow prefHeight="200.0" prefWidth="200.0">
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                      text="Cost: 3  &#10;&#10;Effect: Once per round, you may give your robot priority for one register."/>
+                            </TextFlow>
+                        </TitledPane>
+                        <TitledPane text="Rear Laser">
+                            <TextFlow prefHeight="200.0" prefWidth="200.0">
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                      text="Cost: 2  &#10;&#10;Effect: Your robot may shoot backward as well as forward."/>
+                            </TextFlow>
+                        </TitledPane>
+                    </panes>
+                </Accordion>
+                <Accordion layoutX="317.0" layoutY="41.0" prefHeight="257.0" prefWidth="238.0">
+                    <panes>
+                        <TitledPane text="Memory Swap">
+                            <TextFlow prefHeight="200.0" prefWidth="200.0">
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                      text="Cost: 1  &#10;&#10;Effect: Draw three cards. Then choose three from your hand to put on top of your deck.  "/>
+                            </TextFlow>
+                        </TitledPane>
+                        <TitledPane text="Spam Blocker">
+                            <TextFlow prefHeight="200.0" prefWidth="200.0">
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                      text="Cost: 3  &#10;&#10;Effect: Replace each SPAM damage card in your hand with a card from the top of your deck. Immediately discard the SPAM damage cards by placing them in the SPAM damage card draw pile.&#10;If you draw new SPAM damage cards from your deck, keep them in your hand for this round. "/>
+                            </TextFlow>
+                        </TitledPane>
+                    </panes>
+                </Accordion>
+                <Label layoutX="73.0" layoutY="19.0" text="Permanent :"/>
+                <Label layoutX="317.0" layoutY="19.0" text="Temporary:"/>
+            </AnchorPane>
+        </TitledPane>
+        <TitledPane styleClass="outerTitledPane" text="Board Elements">
+            <Accordion>
+                <panes>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Blue Conveyor Belts">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Blue conveyor belts move any robot resting on them two spaces in the direction of the arrows."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Green Conveyor Belts">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Green conveyor belts move any robot resting on them one space in the direction of the arrows."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Push Panels">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Push panels push any robot resting on them into the next space in the direction the push panel faces. The panels activate only in the register that corresponds to the number on them."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Gears">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Gears rotate robots resting on them 90 degrees in the direction of the arrows."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Energy Spaces">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="When you end a register on an energy space, if there is an energy cube there, take it. If you end the fifth register on an energy space, take an energy cube from the energy bank."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Checkpoints">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="You must reach checkpoints in numerical order. In order to reach a checkpoint, you must be on it at the end of a register, and you may enter a checkpoint from any side. &#10;After you reach a checkpoint, take a checkpoint token, and place it on your player mat to track your progress in the race."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Pits">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="If you land on a pit, you immediately fall in and must reboot your robot."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Walls">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Robots cannot move through walls, and robot and board lasers cannot shoot through walls."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="The Priority Antenna">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="The priority antenna helps determine whose turn it is. As a board element, it acts as a wall. Robots cannot move through, push, shoot through, or occupy the same space as the priority antenna."/>
+                        </TextFlow>
+                    </TitledPane>
+                </panes>
+                <padding>
+                    <Insets left="15.0"/>
+                </padding>
+            </Accordion>
+        </TitledPane>
+        <TitledPane styleClass="outerTitledPane" text="Lasers">
+            <Accordion>
+                <panes>
+                    <TitledPane text="Board Lasers">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Board Lasers fire, hitting any robots in their line of sight. Board lasers cannot fire through walls, the priority antenna, or hit more than one robot, and they shoot from the red and white pointer. &#10;Take a SPAM damage card for each laser that hits you."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Robot Lasers">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Robot lasers fire in the direction a robot is facing. Their range has no limit. Any robot in the line of sight is shot. Robot lasers cannot fire through walls or shoot more than one robot. &#10;Remember to take a SPAM damage card for each laser that hits you."/>
+                        </TextFlow>
+                    </TitledPane>
+                </panes>
+                <padding>
+                    <Insets left="15.0"/>
+                </padding>
+            </Accordion>
+        </TitledPane>
+        <TitledPane prefHeight="273.0" prefWidth="600.0" styleClass="outerTitledPane" text="Robot Interactions ">
+            <Accordion>
+                <panes>
+                    <TitledPane text="Pushing Other Robots">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="If a robot enters a space occupied by another robot, the robot in motion will push the other robot in the direction the pushing robot is moving until it ends its move. Robots do not change the direction they are facing when they are pushed. &#10;Robots can be pushed almost anywhere on the board, including into a pit. They can even be pushed off the side of the board! Robots cannot be pushed through walls. &#10;If a robot pushes another robot into a wall, both robots immediately end their movement. &#10;If a conveyor belt would move a robot into a non-conveyor-belt space where another robot sits, the robot in motion must stop on the last space of the conveyor belt. It does not push the robot in its way."
+                                  wrappingWidth="593.150390625"/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane text="Robot Lasers">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="Robot lasers fire at robots they are facing, as long as the laser’s line of sight is not blocked by a wall, the priority antenna, or another robot. &#10;If your robot is shot by a robot laser, you must take damage in the form of one SPAM damage card for each hit and place it in your discard pile."/>
+                        </TextFlow>
+                    </TitledPane>
+                    <TitledPane prefHeight="200.0" prefWidth="200.0" text="Falling Off The Board">
+                        <TextFlow prefHeight="200.0" prefWidth="200.0">
+                            <Text strokeType="OUTSIDE" strokeWidth="0.0"
+                                  text="If you move off or are pushed off of the board, you must reboot your robot immediately, just as you would if you fell into a pit."/>
+                        </TextFlow>
+                    </TitledPane>
+                </panes>
+                <padding>
+                    <Insets left="15.0"/>
+                </padding>
+            </Accordion>
+        </TitledPane>
+    </panes>
+    <stylesheets>
+        <URL value="@../stylesheets/fonts/futuraFont.css"/>
+        <URL value="@../stylesheets/fonts/futuraFontBold.css"/>
+        <URL value="@../stylesheets/fonts/futuraFontCondensed.css"/>
+        <URL value="@../stylesheets/fonts/futuraFontItalic.css"/>
+        <URL value="@../stylesheets/helpScreen.css"/>
+    </stylesheets>
+</Accordion>

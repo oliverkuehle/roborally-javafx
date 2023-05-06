@@ -1,0 +1,67 @@
+
+
+#chatInteractions {
+    -fx-background-color: F9F9F9;
+}
+
+
+/* Recipient selection: */
+
+#popOverContent {
+    -fx-padding: 10;
+    -fx-spacing: 6;
+}
+
+.recipientButton {
+    -fx-border-color: gray;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+
+#selectedRecipient {
+    -fx-background-color: lightgray;
+    -fx-border-color: gray;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 12;
+}
+
+#selectedRecipient:hover {
+    -fx-background-color: #b2b2b2;
+}
+
+#selectedRecipient:pressed {
+    -fx-background-color: #939393;
+}
+
+
+/* Chat bubble: */
+
+.sentMessage, .receivedMessage {
+    -fx-fill-width: false;
+}
+
+.sentMessage {
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.receivedMessage {
+    -fx-alignment: CENTER_LEFT;
+}
+
+.receivedMessage TextFlow {
+    -fx-text-alignment: RIGHT;
+}
+
+.receivedMessage TextFlow {
+    -fx-text-alignment: LEFT;
+}
+
+.chatTextFlow {
+    -fx-max-width: 200px;
+    -fx-padding: 6;
+    -fx-border-color: gray;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}

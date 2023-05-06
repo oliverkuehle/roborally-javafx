@@ -1,0 +1,8 @@
+@font-face {
+    src:url("../../fonts/Futura-Medium-Italic.ttf");
+}
+
+.futuraFontItalic {
+    -fx-font-family: "Futura Medium Italic";
+}
+

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane fx:id="tallyCounter" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="71.0" prefWidth="121.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.board.TallyCounterController">
+    <ImageView fx:id="sendButton" fitHeight="55.0" fitWidth="22.0" layoutX="100.0" layoutY="63.0" onMouseClicked="#sendRegisterSelection" pickOnBounds="true" preserveRatio="true">
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+        <Image url="@../../../assets/tallyCounter/button.png" />
+    </ImageView>
+    <ImageView fitHeight="136.0" fitWidth="125.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../../../assets/tallyCounter/tallyCounter.png" />
+    </ImageView>
+    <Label fx:id="selectedRegisterNumber" alignment="CENTER" layoutX="32.0" layoutY="78.0" prefHeight="16.0" prefWidth="29.0" text="REG" textFill="#dddddd">
+        <effect>
+            <DropShadow height="1.84" offsetX="1.0" offsetY="-1.0" radius="0.050000000000000044" spread="0.13" width="0.36">
+                <color>
+                    <Color red="0.2800000011920929" green="0.2800000011920929" blue="0.2800000011920929" opacity="0.6271510720252991" />
+                </color>
+            </DropShadow>
+        </effect>
+    </Label>
+    <Label fx:id="counter" alignment="CENTER" layoutX="57.0" layoutY="78.0" prefHeight="16.0" prefWidth="20.0" text="1" textFill="#dddddd">
+        <effect>
+            <DropShadow height="1.84" offsetX="1.0" offsetY="-1.0" radius="0.050000000000000044" spread="0.13" width="0.36">
+                <color>
+                    <Color red="0.2800000011920929" green="0.2800000011920929" blue="0.2800000011920929" opacity="0.6271510720252991" />
+                </color>
+            </DropShadow>
+        </effect>
+    </Label>
+    <Circle fx:id="increaseCountButton" fill="TRANSPARENT" layoutX="55.0" layoutY="42.0" onMouseClicked="#increaseRegisterSelection" radius="14.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0">
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Circle>
+</AnchorPane>

@@ -1,0 +1,37 @@
+#goBackToMainMenu {
+    -fx-background-color: #d67c29;
+    -fx-border-color: black;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 16;
+}
+
+#goBackToMainMenu:hover {
+    -fx-background-color: #cc6630;
+}
+
+#goBackToMainMenu:pressed {
+    -fx-background-color: #b05322;
+}
+
+
+#nextButton {
+    -fx-background-color: #4AA35A;
+    -fx-background-radius: 5px;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+#backButton {
+    -fx-background-color: #C02632;
+    -fx-background-radius: 5px;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+#nextButton, #backButton:hover {
+}
+
+#nextButton, #backButton:disabled {
+
+}

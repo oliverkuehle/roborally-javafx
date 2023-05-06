@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.TilePane?>
+
+<GridPane fx:id="hubGridPane" pickOnBounds="false" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.HubController">
+    <columnConstraints>
+        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints minHeight="10.0" valignment="CENTER" vgrow="SOMETIMES" />
+    </rowConstraints>
+    <AnchorPane fx:id="anchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="697.0" prefWidth="500.0">
+        <GridPane fx:id="temporaryUpgrades" layoutX="216.0" layoutY="560.0" pickOnBounds="false" prefHeight="118.0" prefWidth="222.0">
+            <columnConstraints>
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+            </rowConstraints>
+        </GridPane>
+        <GridPane fx:id="permanentUpgrades" layoutX="55.0" layoutY="560.0" pickOnBounds="false" prefHeight="118.0" prefWidth="148.0">
+            <columnConstraints>
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+            </rowConstraints>
+        </GridPane>
+        <ImageView fitHeight="199.0" fitWidth="671.0" layoutX="32.0" layoutY="450.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../assets/hub/usb_hub.png" />
+        </ImageView>
+        <GridPane fx:id="registers" alignment="CENTER" layoutX="79.0" layoutY="461.0" prefHeight="32.0" prefWidth="338.0">
+            <columnConstraints>
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="220.0" minWidth="10.0" prefWidth="219.19119262695312" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="219.80880737304688" minWidth="10.0" prefWidth="219.80880737304688" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="219.80880737304688" minWidth="10.0" prefWidth="219.80880737304688" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="219.80880737304688" minWidth="10.0" prefWidth="219.80880737304688" />
+                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="219.80880737304688" minWidth="10.0" prefWidth="219.80880737304688" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="31.0" valignment="CENTER" vgrow="SOMETIMES" />
+            </rowConstraints>
+        </GridPane>
+        <ImageView fitHeight="420.0" fitWidth="471.0" layoutX="13.0" layoutY="11.0" pickOnBounds="true">
+            <Image url="@../../assets/hub/usb_case_red.png" />
+        </ImageView>
+        <TilePane fx:id="programmingCards" alignment="CENTER" hgap="10.0" layoutX="69.0" layoutY="40.0" prefHeight="362.0" prefWidth="369.0" vgap="30.0" />
+    </AnchorPane>
+</GridPane>

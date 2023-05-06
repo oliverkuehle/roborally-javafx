@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<GridPane fx:id="timerNotification" maxWidth="282.0" prefHeight="56.0" prefWidth="282.0"
+          style="-fx-background-color: ebebeb; -fx-background-radius: 15;" GridPane.halignment="CENTER"
+          GridPane.valignment="TOP" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.phone.notifcations.TimerNotification">
+    <columnConstraints>
+        <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" percentWidth="80"/>
+        <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" percentWidth="20"/>
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints percentHeight="100"/>
+    </rowConstraints>
+    <effect>
+        <DropShadow offsetY="1.0"/>
+    </effect>
+    <padding>
+        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0"/>
+    </padding>
+    <Label fx:id="message" style="-fx-font-size: 20" alignment="CENTER" prefHeight="49.0" prefWidth="249.0" text="Time remaining: 30"
+           wrapText="true" GridPane.columnIndex="0" GridPane.rowIndex="0" GridPane.valignment="TOP">
+        <GridPane.margin>
+            <Insets bottom="3.0" right="12.0"/>
+        </GridPane.margin>
+    </Label>
+    <ImageView fx:id="timeImage" fitHeight="37.0" fitWidth="37.0" pickOnBounds="true" preserveRatio="true"
+               GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="0" GridPane.valignment="CENTER">
+        <Image url="@../../../../assets/timer/30s.png"/>
+    </ImageView>
+
+</GridPane>

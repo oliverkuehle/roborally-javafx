@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<GridPane fx:id="checkpointNotification" maxHeight="74.0" maxWidth="282.0" prefHeight="74.0" prefWidth="282.0" style="-fx-background-color: ebebeb; -fx-background-radius: 15;" GridPane.halignment="CENTER" GridPane.valignment="TOP" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.phone.notifcations.CheckpointNotification">
+   <columnConstraints>
+      <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="136.7081756591797" minWidth="10.0" prefWidth="59.93206024169922" />
+      <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="223.97542190551758" minWidth="10.0" prefWidth="222.06793975830078" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints maxHeight="29.50364875793457" minHeight="10.0" prefHeight="26.1494197845459" vgrow="ALWAYS" />
+      <RowConstraints fillHeight="false" minHeight="10.0" vgrow="ALWAYS" />
+   </rowConstraints>
+   <effect>
+      <DropShadow offsetY="1.0" />
+   </effect>
+   <padding>
+      <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+   </padding>
+   <ImageView fx:id="checkpointImage" fitHeight="37.0" fitWidth="37.0" pickOnBounds="true" preserveRatio="true" GridPane.halignment="CENTER" GridPane.rowSpan="2" GridPane.valignment="CENTER">
+      <Image url="@../../../../assets/boards/singleTiles/Checkpoint1Done.png" />
+      <effect>
+         <DropShadow height="15.0" radius="7.0" width="15.0" />
+      </effect>
+   </ImageView>
+   <Label style="-fx-font-size: 17" text="Checkpoint reached!" GridPane.columnIndex="1" GridPane.valignment="BOTTOM">
+      <GridPane.margin>
+         <Insets />
+      </GridPane.margin>
+   </Label>
+   <Label fx:id="message" style="-fx-font-size: 14" alignment="TOP_LEFT" prefWidth="209.0" text="sample text" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="1" GridPane.valignment="TOP">
+      <GridPane.margin>
+         <Insets bottom="3.0" right="12.0" />
+      </GridPane.margin>
+   </Label>
+</GridPane>

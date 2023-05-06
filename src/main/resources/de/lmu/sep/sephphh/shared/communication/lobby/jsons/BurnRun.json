@@ -1,0 +1,3575 @@
+{
+  "gameMap": [
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Antenna"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "StartPoint"
+        }
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "B",
+          "orientations": [
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ],
+      [
+        null
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right"
+          ],
+          "type": "RestartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top"
+          ],
+          "registers": [
+            2,
+            4
+          ],
+          "type": "PushPanel"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 5,
+          "isOnBoard": "4B",
+          "type": "CheckPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "5A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "5A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "count": 4,
+          "isOnBoard": "5A",
+          "type": "CheckPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "CheckPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "5A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "5A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "bottom"
+          ],
+          "registers": [
+            2,
+            4
+          ],
+          "type": "PushPanel"
+        },
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "5A",
+          "orientations": [
+            "top"
+          ],
+          "type": "RestartPoint"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "4B",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "4B",
+          "type": "EnergySpace"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "6A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top"
+          ],
+          "type": "RestartPoint"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "6A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Laser"
+        },
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        },
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom"
+          ],
+          "registers": [
+            1,
+            3,
+            5
+          ],
+          "type": "PushPanel"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "clockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "clockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "counterclockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 2,
+          "isOnBoard": "6A",
+          "type": "CheckPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "counterclockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "counterclockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "clockwise"
+          ],
+          "type": "Gear"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        },
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top"
+          ],
+          "registers": [
+            1,
+            3,
+            5
+          ],
+          "type": "PushPanel"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "6A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 3,
+          "isOnBoard": "1A",
+          "type": "CheckPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "orientations": [
+            "top"
+          ],
+          "type": "Laser"
+        },
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom"
+          ],
+          "type": "Wall"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left"
+          ],
+          "type": "RestartPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "1A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "count": 6,
+          "isOnBoard": "6A",
+          "type": "CheckPoint"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "6A",
+          "type": "EnergySpace"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "right",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Pit"
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "isOnBoard": "6A",
+          "type": "EnergySpace"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "top",
+            "bottom"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "orientations": [
+            "right",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "1A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "left",
+            "right"
+          ],
+          "speed": 2,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "left"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "bottom",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "orientations": [
+            "right",
+            "top"
+          ],
+          "speed": 1,
+          "type": "ConveyorBelt"
+        }
+      ],
+      [
+        {
+          "isOnBoard": "6A",
+          "type": "Empty"
+        }
+      ]
+    ]
+  ]
+}

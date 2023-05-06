@@ -1,0 +1,36 @@
+
+.closeButton{
+    -fx-background-color: transparent;
+}
+
+.popup{
+    -fx-background-color: lightblue;
+    -fx-padding: 20px;
+}
+
+.bigText{
+    -fx-text-fill: orange;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.textSmall{
+    -fx-text-fill: orange;
+    -fx-font-size: 12px;
+}
+
+.blackShadow{
+    -fx-background-color: black;
+    -fx-opacity: 0.6;
+    -fx-background-radius: 15px;
+}
+
+.blackShadow2{
+    -fx-background-color: black;
+    -fx-opacity: 0.7;
+    -fx-background-radius: 15px;
+}
+
+
+
+

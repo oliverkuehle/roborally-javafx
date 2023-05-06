@@ -1,0 +1,8 @@
+@font-face {
+    src:url("../../fonts/Futura-Condensed-Medium.ttf");
+}
+
+.futuraFontCondensed {
+    -fx-font-family: "Futura Condensed Medium";
+}
+

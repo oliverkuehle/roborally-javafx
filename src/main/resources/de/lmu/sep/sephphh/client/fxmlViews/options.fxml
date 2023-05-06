@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import org.controlsfx.control.*?>
+
+<AnchorPane fx:id="scene" prefHeight="408.0" prefWidth="578.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.OptionsController">
+    <ImageView fitHeight="410.0" fitWidth="609.0" pickOnBounds="true">
+        <effect>
+            <GaussianBlur radius="3.0" />
+        </effect>
+        <Image url="@../assets/options/metal_background.jpg" />
+    </ImageView>
+
+    <TabPane layoutX="84.0" layoutY="47.0" prefHeight="235.0" prefWidth="434.0" tabClosingPolicy="ALL_TABS">
+        <Tab closable="false" styleClass="futuraFont" text="Game">
+
+            <GridPane prefHeight="162.0" prefWidth="434.0" styleClass="tabContentBackground">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="214.72906494140625" minWidth="10.0" prefWidth="180.0" />
+                    <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="263.5538787841797" minWidth="6.75750732421875" prefWidth="15.0" />
+                    <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="263.5538787841797" minWidth="10.0" prefWidth="245.739501953125" />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                </rowConstraints>
+                <Label text="Always show USB-Hub:" GridPane.rowIndex="1">
+                </Label>
+                <ToggleSwitch fx:id="isHubPinned" prefHeight="20.0" prefWidth="32.0" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </ToggleSwitch>
+                <Label text="ScrollBar visibility:" GridPane.rowIndex="2" />
+                <ToggleSwitch fx:id="isScrollBarsVisible" prefHeight="20.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </ToggleSwitch>
+                <Label text="Desk-Zoom:" GridPane.rowIndex="3">
+                </Label>
+                <Slider fx:id="zoomSlider" blockIncrement="0.1" majorTickUnit="0.25" max="1.5" min="0.5" minorTickCount="1" prefHeight="16.0" prefWidth="180.0" value="1.0" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                    <cursor>
+                        <Cursor fx:constant="H_RESIZE" />
+                    </cursor>
+                </Slider>
+                <Label text="Checkpoints opacity:" GridPane.rowIndex="4">
+                </Label>
+                <Slider fx:id="checkpointOpacitySlider" blockIncrement="0.1" majorTickUnit="0.25" max="1.0" minorTickCount="1" prefHeight="16.0" prefWidth="180.0" snapToTicks="true" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                    <cursor>
+                        <Cursor fx:constant="H_RESIZE" />
+                    </cursor>
+                </Slider>
+            </GridPane>
+        </Tab>
+
+        <Tab closable="false" styleClass="futuraFont" text="Sound">
+            <GridPane styleClass="tabContentBackground">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="228.96298217773438" minWidth="10.0" prefWidth="180.0" />
+                    <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="228.96298217773438" minWidth="10.0" prefWidth="15.0" />
+                    <ColumnConstraints fillWidth="false" hgrow="NEVER" minWidth="10.0" />
+                    <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="140.35354614257812" minWidth="10.0" prefWidth="99.25051879882812" />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                </rowConstraints>
+                <Label text="Background music:" GridPane.rowIndex="1">
+             </Label>
+                <ChoiceBox fx:id="musicTrackSelection" prefWidth="150.0" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+
+                <Label text="Music volume:" GridPane.rowIndex="2">
+          </Label>
+                <Label text="Sound volume:" GridPane.rowIndex="3">
+             </Label>
+                <Slider fx:id="volumeMusicSlider" max="0.2" prefHeight="20.0" prefWidth="150.0" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                    <cursor>
+                        <Cursor fx:constant="H_RESIZE" />
+                    </cursor>
+                </Slider>
+                <Slider fx:id="volumeSoundSlider" max="1.0" prefHeight="20.0" prefWidth="150.0" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                    <cursor>
+                        <Cursor fx:constant="H_RESIZE" />
+                    </cursor>
+                </Slider>
+                <ToggleSwitch fx:id="muteMusic" prefHeight="25.0" prefWidth="0.0" selected="true" GridPane.columnIndex="3" GridPane.rowIndex="2">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </ToggleSwitch>
+                <ToggleSwitch fx:id="muteSounds" prefHeight="25.0" prefWidth="0.0" selected="true" GridPane.columnIndex="3" GridPane.rowIndex="3">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </ToggleSwitch>
+            </GridPane>
+        </Tab>
+        <Tab closable="false" styleClass="futuraFont" text="Server">
+            <GridPane styleClass="tabContentBackground">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" minWidth="10.0" prefWidth="180.0" />
+                    <ColumnConstraints minWidth="10.0" prefWidth="15.0" />
+                    <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                </rowConstraints>
+                <Label text="Server IP:" GridPane.rowIndex="1">
+          </Label>
+                <Label text="Server Port:" GridPane.rowIndex="2">
+             </Label>
+                <TextField fx:id="serverIp" promptText="Server IP" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                    <cursor>
+                        <Cursor fx:constant="TEXT" />
+                    </cursor>
+                </TextField>
+                <TextField fx:id="serverPort" prefHeight="26.0" prefWidth="132.0" promptText="Server Port" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                    <cursor>
+                        <Cursor fx:constant="TEXT" />
+                    </cursor>
+                </TextField>
+            </GridPane>
+        </Tab>
+    </TabPane>
+
+    <Button layoutX="84.0" layoutY="326.0" mnemonicParsing="false" onAction="#hideOptions" style="-fx-font-size: 16;" text="Close &amp; save options" AnchorPane.bottomAnchor="50.0" AnchorPane.leftAnchor="84.0">
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+    <Button fx:id="mainMenuButton" layoutX="344.0" layoutY="326.0" mnemonicParsing="false" onAction="#exitToMainMenu" style="-fx-font-size: 16;" text="Return to main menu" AnchorPane.bottomAnchor="50.0" AnchorPane.rightAnchor="91.0">
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+   <Button layoutX="468.0" layoutY="55.0" mnemonicParsing="false" onAction="#resetOptions" text="Reset" AnchorPane.rightAnchor="91.0">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+   </Button>
+   <stylesheets>
+      <URL value="@../stylesheets/options.css" />
+      <URL value="@../stylesheets/fonts/futuraFont.css" />
+      <URL value="@../stylesheets/fonts/futuraFontBold.css" />
+      <URL value="@../stylesheets/fonts/futuraFontCondensed.css" />
+      <URL value="@../stylesheets/fonts/futuraFontItalic.css" />
+   </stylesheets>
+</AnchorPane>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.layout.*?>
+<VBox prefHeight="538.0" prefWidth="294.0" stylesheets="@../../../stylesheets/mainStage/phone/phoneUpgrade.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.phone.upgradeShop.UpgradeShopController">
+    <HBox fx:id="info" alignment="CENTER" prefHeight="48.0" prefWidth="294.0" spacing="20.0">
+        <Label fx:id="infoText" alignment="CENTER" maxWidth="255.0" prefHeight="55.0" text="Your turn!" textAlignment="CENTER" wrapText="true" style="-fx-font-size: 17"/>
+        <Button fx:id="skipButton" mnemonicParsing="false" prefHeight="38.0" prefWidth="60.0" styleClass="defaultButtonStyle" text="SKIP" style="-fx-font-size: 16">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+      <VBox.margin>
+         <Insets bottom="10.0" top="50.0" />
+      </VBox.margin>
+    </HBox>
+    <GridPane fx:id="upgradeShop" prefHeight="429.0" prefWidth="294.0">
+        <columnConstraints>
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+        </rowConstraints>
+    </GridPane>
+</VBox>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.Color?>
+<GridPane maxHeight="80.0" maxWidth="294.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="73.0" prefWidth="294.0" stylesheets="@../../../stylesheets/mainStage/phone/phoneOverview.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.phone.overview.OverviewPlayerInfoController">
+    <columnConstraints>
+        <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" minWidth="10.0" prefWidth="294.0" />
+        <ColumnConstraints />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints maxHeight="-Infinity" minHeight="10.0" prefHeight="30.0" vgrow="ALWAYS" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="ALWAYS" />
+        <RowConstraints />
+    </rowConstraints>
+     <HBox fx:id="playerNameTab" alignment="CENTER" maxHeight="30.0" spacing="3.0" styleClass="playerInfoTab">
+         <padding>
+             <Insets left="3.0" right="5.0" />
+         </padding>
+       <ImageView fx:id="robotImage" fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true" scaleX="1.4" scaleY="1.4" translateY="-6.0">
+           <HBox.margin>
+               <Insets />
+           </HBox.margin>
+         <effect>
+            <DropShadow height="1.5" offsetY="1.0" radius="0.375" width="2.0">
+               <color>
+                  <Color opacity="0.6921606063842773" />
+               </color>
+            </DropShadow>
+         </effect>
+       </ImageView>
+         <Label fx:id="playerName" style="-fx-font-size: 15" text="Name"/>
+      <GridPane.margin>
+         <Insets left="8.0" />
+      </GridPane.margin>
+     </HBox>
+    <HBox maxHeight="30.0" prefHeight="30.0" spacing="3.0" GridPane.halignment="RIGHT">
+      <HBox fx:id="upgradesTab" alignment="CENTER_LEFT" fillHeight="false" prefHeight="100.0" spacing="2.0" styleClass="playerInfoTab">
+         <padding>
+            <Insets left="4.0" right="4.0" top="2.0" />
+         </padding>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </HBox>
+        <HBox fx:id="checkpointsTab" alignment="CENTER_LEFT" fillHeight="false" prefHeight="100.0" spacing="2.0" styleClass="playerInfoTab">
+            <padding>
+                <Insets left="4.0" right="4.0" />
+            </padding>
+            <Region prefHeight="20.0" prefWidth="20.0" style="-fx-shape: &quot;M17.4 35.7q.45 0 .775-.35t.325-.75v-8.9h5.7l1.6 3.15q.2.4.55.625.35.225.75.225h7.15q.65 0 1.05-.4t.4-1.05v-8.5q0-.65-.4-1.05t-1.05-.4H29.8l-1.6-3.2q-.2-.35-.55-.575-.35-.225-.75-.225h-9.15q-.65 0-1.05.4t-.4 1.05V34.6q0 .45.35.775t.75.325Zm10.25-8.2-2-4H18.5v-7h7.85l2 4h5.15v7ZM24 43q-4 0-7.475-1.45-3.475-1.45-6.05-4.025Q7.9 34.95 6.45 31.475 5 28 5 24q0-3.95 1.45-7.425 1.45-3.475 4.025-6.05 2.575-2.575 6.05-4.05Q20 5 24 5q3.95 0 7.425 1.475 3.475 1.475 6.05 4.05 2.575 2.575 4.05 6.025Q43 20 43 24t-1.475 7.475q-1.475 3.475-4.05 6.05Q34.9 40.1 31.45 41.55 28 43 24 43Zm0-2.25q7.1 0 11.925-4.825Q40.75 31.1 40.75 24q0-7.1-4.825-11.925Q31.1 7.25 24 7.25q-7.1 0-11.925 4.825Q7.25 16.9 7.25 24q0 7.1 4.825 11.925Q16.9 40.75 24 40.75ZM24 24Z&quot;; -fx-background-color: black;" />
+            <Label fx:id="reachedCheckpoints" text="0/3" style="-fx-font-size: 15"/>
+        </HBox>
+        <HBox fx:id="energyTab" alignment="CENTER_LEFT" fillHeight="false" prefHeight="100.0" spacing="2.0" styleClass="playerInfoTab">
+            <padding>
+                <Insets left="4.0" right="4.0" />
+            </padding>
+            <Region prefHeight="20.0" prefWidth="20.0" style="-fx-shape: &quot;M24,43C21.4,43 18.942,42.5 16.625,41.5C14.308,40.5 12.292,39.142 10.575,37.425C8.858,35.708 7.5,33.692 6.5,31.375C5.5,29.058 5,26.6 5,24C5,21.367 5.5,18.892 6.5,16.575C7.5,14.258 8.858,12.25 10.575,10.55C12.292,8.85 14.308,7.5 16.625,6.5C18.942,5.5 21.4,5 24,5C26.633,5 29.108,5.5 31.425,6.5C33.742,7.5 35.75,8.85 37.45,10.55C39.15,12.25 40.5,14.258 41.5,16.575C42.5,18.892 43,21.367 43,24C43,26.6 42.5,29.058 41.5,31.375C40.5,33.692 39.15,35.708 37.45,37.425C35.75,39.142 33.742,40.5 31.425,41.5C29.108,42.5 26.633,43 24,43ZM24,40.75C28.667,40.75 32.625,39.117 35.875,35.85C39.125,32.583 40.75,28.633 40.75,24C40.75,19.333 39.125,15.375 35.875,12.125C32.625,8.875 28.667,7.25 24,7.25C19.367,7.25 15.417,8.875 12.15,12.125C8.883,15.375 7.25,19.333 7.25,24C7.25,28.633 8.883,32.583 12.15,35.85C15.417,39.117 19.367,40.75 24,40.75ZM23.617,35.7L30.942,21.652L24.711,21.652L24.711,12.25L17.058,26.353L23.617,26.353L23.617,35.7Z&quot;; -fx-background-color: black;" />
+            <Label fx:id="energyAmount" text="5" style="-fx-font-size: 15"/>
+        </HBox>
+      <GridPane.margin>
+         <Insets right="5.0" />
+      </GridPane.margin>
+    </HBox>
+    <GridPane fx:id="registers" alignment="CENTER" minWidth="294.0" nodeOrientation="LEFT_TO_RIGHT" prefWidth="294.0" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER">
+        <columnConstraints>
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="58.0" minWidth="10.0" prefWidth="58.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="58.0" minWidth="10.0" prefWidth="58.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="58.0" minWidth="10.0" prefWidth="58.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="58.0" minWidth="10.0" prefWidth="58.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="58.0" minWidth="10.0" prefWidth="58.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" valignment="CENTER" vgrow="SOMETIMES" />
+        </rowConstraints>
+    </GridPane>
+   <effect>
+      <DropShadow />
+   </effect>
+</GridPane>

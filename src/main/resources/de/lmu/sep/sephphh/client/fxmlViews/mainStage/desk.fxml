@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+
+<GridPane fx:id="deskContainer" alignment="CENTER" prefHeight="720.0" prefWidth="1278.0" stylesheets="@../../stylesheets/mainStage/desk.css" StackPane.alignment="CENTER" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.sep.sephphh.client.viewModel.mainStage.DeskController">
+    <columnConstraints>
+        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="395.0" prefWidth="405.991943359375" />
+        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="222.0" prefWidth="872.008056640625" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    </rowConstraints>
+    <StackPane fx:id="deskAndBoard" prefHeight="150.0" prefWidth="1472.0" translateX="160.0" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.valignment="CENTER" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1">
+        <ImageView fx:id="deskBackground" fitHeight="964.0" fitWidth="1629.0" pickOnBounds="true" StackPane.alignment="CENTER">
+            <Image url="@../../assets/filledDesk.jpg" />
+        </ImageView>
+        <Pane prefHeight="200.0" prefWidth="200.0">
+            <fx:include fx:id="ticTacToeField" source="board/ticTacToe.fxml" />
+        </Pane>
+        <fx:include source="board/board.fxml" StackPane.alignment="CENTER" />
+      <cursor>
+         <Cursor fx:constant="OPEN_HAND" />
+      </cursor>
+    </StackPane>
+    <fx:include source="phone/phoneBody.fxml" GridPane.halignment="CENTER" GridPane.valignment="CENTER" />
+    <fx:include fx:id="boardPreview" source="board/boardPreview.fxml" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.hgrow="ALWAYS" GridPane.valignment="CENTER" />
+    <ScrollBar fx:id="horizontalScrollBar" blockIncrement="100.0" max="639.0" min="-639.0" unitIncrement="100.0" value="160.0" visible="false" visibleAmount="100.0" GridPane.columnSpan="2" GridPane.valignment="BOTTOM">
+        <GridPane.margin>
+            <Insets left="45.0" />
+        </GridPane.margin>
+    </ScrollBar>
+    <ScrollBar fx:id="verticalScrollBar" blockIncrement="100.0" max="360.0" min="-360.0" orientation="VERTICAL" unitIncrement="100.0" visible="false" visibleAmount="100.0" GridPane.columnIndex="1" GridPane.halignment="RIGHT" />
+    <Button id="helpButton" focusTraversable="false" mnemonicParsing="false" onAction="#onHelpClicked" prefHeight="40.0" prefWidth="40.0" style="-fx-border-color: black;" GridPane.valignment="TOP">
+        <GridPane.margin>
+            <Insets left="8.0" top="8.0" />
+        </GridPane.margin>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+    <Button id="settingsButton" focusTraversable="false" mnemonicParsing="false" onAction="#onSettingsClicked" prefHeight="40.0" prefWidth="40.0" style="-fx-border-color: black;" GridPane.valignment="BOTTOM">
+        <GridPane.margin>
+            <Insets bottom="8.0" left="8.0" />
+        </GridPane.margin>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+</GridPane>

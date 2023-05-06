@@ -1,0 +1,7 @@
+#boardScrollPane .viewport {
+    -fx-background-color: transparent;
+}
+
+#boardScrollPane {
+    -fx-background-color: transparent;
+}
