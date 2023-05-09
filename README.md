@@ -4,11 +4,6 @@
 
 Willkommen im Hauptprojekt-Repository der Gruppe Hektische Hebammen!
 
-Die Wiki-Homepage ist unter diesem [Link](https://gitlab2.cip.ifi.lmu.de/dbs_sep/dbs_sep2022-23/hektische-hebammen-hp/-/wikis/home) zu erreichen. 
-Dort gibt es nähere Informationen zur Projektorganisation, Designerstellung und fertigen Implementierung. Außerdem sind dort alle Diagramme zu finden.
-
-Zur Spielerklärung geht es [hier](https://gitlab2.cip.ifi.lmu.de/dbs_sep/dbs_sep2022-23/hektische-hebammen-hp/-/wikis/Das-Brettspiel-Robo-Rally).
-
 ## Voraussetzungen
 
 Zum Starten des Spiels ist mindestens JDK 19, bzw. jre 1.8.0 notwendig. Die .jar-Dateien können bei einer korrekten Java-Installation durch einen einfachen Doppelklick gestartet werden,
