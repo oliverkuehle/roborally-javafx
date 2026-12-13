@@ -190,7 +190,7 @@ public class BoardJSONCreator {
     public void createJSONFile() throws IOException {
         createMapList();
         MapWrapper wrapper = new MapWrapper(xList);
-        FileWriter file = new FileWriter("src\\main\\resources\\de\\lmu\\sep\\sephphh\\shared\\communication\\lobby\\jsons\\singleboards\\" + mapName + ".json");
+        FileWriter file = new FileWriter("src/main/resources/de/lmu/sep/sephphh/shared/communication/lobby/jsons/singleboards/" + mapName + ".json");
         file.write(wrapper.wrapInJson());
         file.close();
     }

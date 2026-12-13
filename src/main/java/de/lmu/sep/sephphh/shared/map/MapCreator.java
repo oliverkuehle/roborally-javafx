@@ -429,7 +429,7 @@ public class MapCreator {
 
     private List<List<List<Field>>> getBoard(Boards boardName) throws Exception {
         String boardNameString = determineCurrentBoard(boardName);
-        return MapWrapper.unwrapFromJson(readFileAsString("C:\\SEPHPRepo\\src\\main\\resources\\de\\lmu\\sep\\sephphh\\shared\\communication\\lobby\\jsons\\singleboards\\"+ boardNameString + ".json")).getGameMap();
+        return MapWrapper.unwrapFromJson(readFileAsString("src/main/resources/de/lmu/sep/sephphh/shared/communication/lobby/jsons/singleboards/"+ boardNameString + ".json")).getGameMap();
     }
 
     private void addRestartPoints(List<List<List<Field>>> xListWholeBoard, Map<Coordinates, RestartPoint> restartPointMap) {

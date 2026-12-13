@@ -19,7 +19,7 @@ public class MapCreatorMain {
             List<List<List<Field>>> xList = mapCreator.createMap(boardName);
             if (xList != null) {
                 MapWrapper wrapper = new MapWrapper(xList);
-                FileWriter file = new FileWriter("C:\\SEPHPRepo\\src\\main\\resources\\de\\lmu\\sep\\sephphh\\shared\\communication\\lobby\\jsons\\" + boardName + ".json");
+                FileWriter file = new FileWriter("src/main/resources/de/lmu/sep/sephphh/shared/communication/lobby/jsons/" + boardName + ".json");
                 file.write(wrapper.wrapInJson());
                 file.close();
             }
